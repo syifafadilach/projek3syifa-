@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+    
+  </script>
+
+  <style>
+    .topbar {
+      background: #3d6b3d;
+      color: white;
+      font-size: 14px;
+      padding: 0 20px;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #3d6b3d !important;
+      font-size: 24px;
+    }
+    .carousel-item {
+      height: 90vh;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .overlay {
+      background: rgba(0,0,0,0.5);
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+    }
+    .carousel-caption {
+      bottom: 30%;
+    }
+    .btn-green {
+      background: #3d6b3d;
+      color: white;
+    }
+       .about-section {
+      padding: 80px 0;
+    }
+
+    .about-img img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .about-title {
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    .about-subtitle {
+      font-size: 14px;
+      color: #777;
+      letter-spacing: 1px;
+      margin-top: 30px;
+      color: #2e7d32;
+    }
+
+    .about-box {
+      background: #f5f1e8;
+      padding: 20px;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+
+    .btn-success {
+      background-color: #5a8f3d;
+      border: none;
+    }
+
+    .nav-pills .nav-link.active {
+      background-color: #5a8f3d;
+    }
+
+    .nav-pills .nav-link {
+      color: #000;
+    }
+    .environs {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background:hsl(137, 17%, 84%);
+  padding: 50px 20px;
+}
+
+.environs .sub-title {
+  color: green;
+  font-size: 14px;
+}
+
+.environs .title {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.environs .card-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.environs .card {
+  width: 220px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.environs .card:hover {
+  transform: translateY(-5px);
+}
+
+.environs .card img{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.environs .card h3 {
+  margin: 10px;
+  z-index: 2;
+  position: absolute;
+  color: #fff;
+  font-size: medium;
+  margin-top: 170px;
+}
+
+.environs .card p {
+  font-size: 14px;
+  padding: 0 10px 15px;
+  color: #555;
+}
+
+.environs .btn {
+  margin-top: 30px;
+  padding: 10px 20px;
+  border: none;
+  background: #3d6b3d;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.section-donation {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.section-donation h5 {
+  color: #6c9f7a;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  font-size: small;
+}
+
+.section-donation h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cards-donation {
+  position: relative;
+  width: 320px;
+  height: 380px;
+  overflow: hidden;
+}
+
+.cards-donation img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-donation {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  text-align: left;
+}
+
+.overlay-donation span {
+  font-size: 12px;
+  color: #9be3b0;
+  margin-bottom: 5px;
+}
+
+.overlay-donation h3 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.overlay-donation p {
+  font-size: 13px;
+  color: #ddd;
+}
+
+.btn-donation {
+  margin-top: 40px;
+}
+
+.btn-donation a {
+  background: #3d6b3d;
+  color: white;
+  padding: 10px 25px;
+  text-decoration: none;
+  font-size: 14px;
+  display: inline-block;
+}
+
+
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:sans-serif;
+}
+
+.achievement{
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1521791136064-7986c2920216') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  color:white;
+ 
+}
+
+.overlay-achievements{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+  
+}
+
+.content{
+  position:relative;
+  text-align:center;
+}
+
+.cards-achievement{
+  display:flex;
+  gap:20px;
+  margin-top:10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card-achievements{
+  width:200px;
+  padding:20px;
+  border:1px solid rgba(255 ,255, 255, 0.5);
+  border-radius:10px;
+  backdrop-filter:blur(5px);
+}
+
+.card-achievements i{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.card-achievements h3{
+  font-size:16px;
+  margin-bottom:10px;
+}
+
+.counter{
+  border:1px dashed white;
+  padding:5px;
+  display:inline-block;
+  margin-top:10px;
+}
+
+.btn-achievements{
+  margin-top:20px;
+  padding:10px 20px;
+  background: #3d6b3d;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.slider-wrapper {
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* NAV ATAS */
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.nav-top button {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+}
+
+/* SLIDER */
+.slider {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.card-custom {
+  min-width: 280px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card-custom img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.overlay-even {
+  background: #2e7d32;
+  color: white;
+  padding: 20px;
+  text-align: left;
+}
+.wrapper-berita {
+  padding: 50px;
+  background: #f5f5f5;
+  text-align: center;
+}
+
+.subtitle-berita {
+  color: #6aa56a;
+  font-size: 14px;
+}
+
+.title-berita {
+  font-size: 26px;
+  margin-bottom: 40px;
+}
+
+.card img {
+  height: 150px;
+  object-fit: cover;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px;
+  font-size: 12px;
+  color: #fff;
+  margin-top: -30px;
+  position: relative;
+}
+.meta i{
+  font-size: 14px;
+}
+.meta span {
+  background: rgba(0,0,0,0.6);
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+
+.btn-green {
+  background: #3e8e41;
+  color: #fff;
+}
+
+.btn-green:hover {
+  background: #3e8e41;
+}
+.gallery {
+  text-align: center;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.gallery h4 {
+  color: green;
+  margin-bottom: 10px;
+  font-size: small;
+}
+
+.gallery h2 {
+  margin-bottom: 10px;
+}
+
+.gallery p {
+  color: gray;
+  margin-bottom: 30px;
+}
+.gallery-container {
+  display: flex;
+  gap: 0px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+
+.card-galery {
+  position: relative;
+  width: 33.33%;
+  overflow: hidden;
+  
+}
+
+
+.card-galery img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  aspect-ratio: 16/9;
+}
+
+.overlay-galery {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  background: rgba(0, 0, 0, 0.5);
+  text-align: left;
+  
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.wrapper-volunter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container-volunter {
+  display: flex;
+  gap: 40px;
+}
+
+.left {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  gap: 20px;
+}
+
+.card-volunter {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-volunter img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.overlay-volunter {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+
+.right {
+  max-width: 400px;
+}
+
+.right h4 {
+  color: #6bbf59;
+  margin-bottom: 10px;
+  font-size: small;
+}
+
+.right h2 {
+  margin-bottom: 15px;
+}
+
+.right p {
+  font-size: 14px;
+  color: #555;
+}
+
+.list {
+  list-style: none;
+  margin: 15px 0;
+}
+
+.list li {
+  margin-bottom: 8px;
+}
+
+button {
+  background: #3d6b3d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4fa844;
+}
+
+.footer {
+  background: #1c1c1c;
+  color: #ccc;
+  padding: 50px 80px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.footer ul li::before {
+  content: "› ";
+  color: #aaa;
+}
+
+.newsletter input {
+  padding: 10px;
+  border: none;
+  width: 150px;
+}
+
+.newsletter button {
+  padding: 10px 15px;
+  border: none;
+  background: #3d6b3d;
+  color: white;
+  cursor: pointer;
+}
+
+.gallery-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
+  gap: 8px;
+}
+
+.gallery-footer img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+</style>
+</head>
+<body>
+<!-- Topbar -->
+<div class="topbar py-1">
+  <div class="container d-flex justify-content-between align-items-center">
+
+    <!-- Kiri -->
+    <div>
+      <i class="bi bi-envelope me-2"></i> Example@gmail.com
+      <span class="ms-3">
+        <i class="bi bi-telephone me-2"></i> +01234567890
+      </span>
+    </div>
+    <div>
+      <a href="#" class="text-white me-2"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white me-2"><i class="bi bi-twitter"></i></a>
+      <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-white me-2"><i class="bi bi-pinterest"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-expand-lg bg-light">
+  <div class="container">
+    <a class="navbar-brand" href="#">Environs</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+    <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link" href="#beranda">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#causes.html">Causes</a></li>
+        <li class="nav-item"><a class="nav-link" href="#event.html">Events</a></li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                Pages
+            </a>
+                <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                <li><a class="dropdown-item" href="single.html">Single Page</a></li>
+                <li><a class="dropdown-item" href="team.html">Our Team</a></li>
+                <li><a class="dropdown-item" href="testimonial.html">Testimonial</a></li>
+                <li><a class="dropdown-item" href="404.html">404 Page</a></li>
+            </li>
+    </ul>
+        <li class="nav-item"><a class="nav-link" href="#contact.html">Contact</a></li>
+        <li class="nav-item ms-2">
+            <a class="btn btn-green" href="donate.html">Donate Now</a>
+        </li>
+    </ul>
+    </div>
+</nav>
+<section id="beranda" class="">
+<!-- Carousel -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+  <div class="carousel-indicators">
+    <button data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+    <button data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+    <button data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active" style="background-image:url(asset/gunung\ 2.jpg);">
+      <div class="overlay"></div>
+      <div class="carousel-caption text-white">
+        <h6>WAKTUNYA BERAKSI</h6>
+        <h1>Pulihkan Hijau Bumi Kita</h1>
+        <p>Satu pohon yang Anda tanam hari ini adalah nafas bagi generasi mendatang. Mari bergabung dalam gerak reboisasi nasional.</p>
+        <a class="btn btn-green">Mulai Menanam</a>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item" style="background-image:url(asset/Beautiful\ morning\ view\ from\ indonesia\ of\ mountains\ and\ tropical\ forest\ _\ Premium\ Photo.jpg);">
+      <div class="overlay"></div>
+      <div class="carousel-caption text-white">
+        <h6>WARISAN MASA DEPAN</h6>
+        <h1>Edukasi Untuk Perubahan</h1>
+        <p>Membangun kesadaran lingkungan sejak dini melalui workshop dan kelas alam. Jadilah bagi para calon penjaga bumi.</p>
+        <a class="btn btn-green">Daftar Relawan Pengajar</a>
+      </div>
+    </div>
+
+
+    <!-- Slide 3 -->
+    <div class="carousel-item" style="background-image:url(asset/gunung\ 1.jpg);">
+      <div class="overlay"></div>
+      <div class="carousel-caption text-white">
+        <h6>BEBASKAN DARI PLASTIK</h6>
+        <h1>Jaga Laut, Jaga Kehidupan</h1>
+        <p>Lautan yang bersih adalah kunci keseimbangan iklim, Bergabunglah dengan relawan pesisir yang membersihkan ekosistem laut kita.</p>
+        <a class="btn btn-green">Gabung Aksi Pantai</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+<section id="about" class="">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- KIRI (GAMBAR) -->
+      <div class="col-md-6 about-img">
+        <img src="asset/Beautiful morning view from indonesia of mountains and tropical forest _ Premium Photo.jpg" alt="eco">
+      </div>
+
+      <!-- KANAN (TEKS) -->
+      <div class="col-md-6">
+        <p class="about-subtitle">ABOUT US</p>
+        <h2 class="about-title">Misi Utama Kami Adalah Menjaga Kelestarian Alam</h2>
+
+        <p class="text-muted">
+          Kami adalah organisasi yang berdedikasi untuk memulihkan ekosistem dan mengedukasi masyarakat tentang pentingnya keberlanjutan. Bersama, kita bisa menciptakan dunia yang lebih hijau untuk generasi mendatang.
+        </p>
+
+        <!-- TAB -->
+        <ul class="nav nav-pills mb-3">
+          <li class="nav-item">
+            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#about">About</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#mission">Mission</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#vision">Vision</button>
+          </li>
+        </ul>
+
+        <!-- ISI TAB -->
+        <div class="tab-content about-box">
+          <div class="tab-pane fade show active" id="about">
+            <h6>TENTANG KAMI</h6>
+            <p class="text-muted">
+              Mengurangi dampak pemanasan global melalui aksi penanaman hutan kembali dan kampanye pengurangan limbah plastik secara berkelanjutan.
+            </p>
+            <a href="#" class="btn btn-success btn-sm">Read More</a>
+          </div>
+
+          <div class="tab-pane fade" id="mission">
+            <p class="text-muted">Misi kami adalah melindungi lingkungan dan meningkatkan kesadaran masyarakat.</p>
+          </div>
+
+          <div class="tab-pane fade" id="vision">
+            <p class="text-muted">Visi kami adalah dunia yang lebih hijau dan berkelanjutan.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="environs">
+
+  <p class="sub-title">WHAT WE DO</p>
+  <h2 class="title">Kontribusi Nyata Kami Untuk Menjaga <br> Kelestarian Lingkungan</h2>
+
+  <div class="card-wrapper">
+    
+    <div class="card">
+      <img src="asset/kerala munnar.jpg">
+      <h3>Penggalangan Dana</h3>
+      <p>Mengumpulkan dukungan finansial secara transparan untuk membiayai proyek penghijauan di berbagai wilayah.</p>
+    </div>
+
+    <div class="card">
+      <img src="asset/kids are like plants.jpg">
+      <h3>Kemitraan Strategis</h3>
+      <p>Bekerja sama dengan pemerintah dan sektor swasta untuk menyediakan layanan lingkungan berkelanjutan.</p>
+    </div>
+
+    <div class="card">
+      <img src="asset/Monsoon Visits.jpg">
+      <h3>Organisasi Terpadu</h3>
+      <p>Menyediakan tur edukasi alam yang di pandu oleh ahli profesional untuk meningkatkan ekosistem hutan.</p>
+    </div>
+
+    <div class="card">
+      <img src="asset/World Environment Day.jpg">
+      <h3>Konservasi Satwa</h3>
+      <p>Melindungi habitat asli hewan liar dari pemburuan dan kerusakan lahan guna menjaga rantai makanan.</p>
+    </div>
+
+  </div>
+  <button class="btn" onclick="readMore()">Read More</button>
+</section>
+
+<section id="services.html" class="section-donation">
+  <h5>DONATION</h5>
+  <h2>Your money will save our life</h2>
+
+  <div class="cards">
+    
+    <div class="cards-donation">
+      <img src="asset/Banjir.jpg" alt="">
+      <div class="overlay-donation">
+        <span>NATURE CARE</span>
+        <h3>Help save our earth</h3>
+        <p>Protect natural habitats and support</p>
+        <p>communities affected by climate change.
+Together, we can rebuild and restore balance.</p>
+      </div>
+    </div>
+
+    <div class="cards-donation">
+      <img src="asset/Hutan kebakaran.jpg" alt="">
+      <div class="overlay-donation">
+        <span>ECOSYSTEM</span>
+        <h3>Help Us More</h3>
+        <p>Protect Environments</p>
+        <p>Every contribution helps save lives and ecosystems.</p>
+      </div>
+    </div>
+
+    <div class="cards-donation">
+      <img src="asset/download (29).jpg" alt="">
+      <div class="overlay-donation">
+        <span>RECYCLING</span>
+        <h3>Help Us More</h3>
+        <p>Protect Environments</p>
+        <p>Encourage eco-friendly farming and greener living.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="btn-donation">
+    <a href="#">All Donation</a>
+  </div>
+</section>
+
+<section id="causes.html" class="">
+<div class="achievement">
+  <div class="overlay-achievements"></div>
+
+  <div class="content">
+    <h2 class="text-success">Achievements</h2>
+    <p>pencapaian lingkungan yg bersih dan sehat bukanlah sebuah tujuan berkelanjutan yang bermula dari kesadaran individu dan kolaborasi komunitas..</p>
+
+    <div class="cards-achievement">
+
+      <div class="card-achievements">
+        <i class="bi bi-hand-thumbs-up"></i>
+        <h3>Beavers Saved</h3>
+        <div class="counter" data-target="3600">0</div>
+      </div>
+
+      <div class="card-achievements">
+        <i class="bi bi-cash-stack"></i>
+        <h3>Funds Collected</h3>
+        <div class="counter" data-target="513">0</div>
+      </div>
+
+      <div class="card-achievements">
+        <i class="bi bi-person"></i>
+        <h3>Volunteer</h3>
+        <div class="counter" data-target="713">0</div>
+      </div>
+
+      <div class="card-achievements">
+        <i class="bi bi-heart-fill"></i>
+        <h3>Days of Help</h3>
+        <div class="counter" data-target="487">0</div>
+      </div>
+
+    </div>
+
+    <button class="btn-achievements">Join With Us</button>
+  </div>
+</div>
+</section>
+
+
+<section id="event.html" class="">
+<div class="container py-5 text-center">
+
+  <h6 class="text-success">UPCOMING EVENTS</h6>
+  <h2 class=" mb-4">
+    Bantulah hari ini karena besok mungkin Anda<br>
+    yang membutuhkan lebih banyak bantuan!
+  </h2>
+
+  <div class="slider-wrapper">
+
+    
+    <div class="nav-top">
+      <button onclick="slideLeft()">
+        <i class="bi bi-arrow-left"></i>
+      </button>
+      <button onclick="slideRight()">
+        <i class="bi bi-arrow-right"></i>
+      </button>
+    </div>
+
+    <!-- slider -->
+    <div class="slider" id="slider">
+
+      <div class="card-custom">
+        <img src="asset/Hutan kebakaran.jpg">
+        <div class="overlay-even">
+          <h5>Evakuasi dan posko pengungsian</h5>
+          <p>penyediaan tempat bernaung sementara yang aman.</p>
+          <button class="btn btn-light btn-sm">Read More</button>
+        </div>
+      </div>
+
+      <div class="card-custom">
+        <img src="asset/download (27).jpg">
+        <div class="overlay-even">
+          <h5>Bantuan Medis </h5>
+          <p>pemerintah bersama tim medis wajib memberikan pengobatan langsng di lokasi maupun rujukan ke fasilitas kesehatan</p>
+          <button class="btn btn-light btn-sm">Read More</button>
+        </div>
+      </div>
+
+      <div class="card-custom">
+        <img src="asset/Banjir.jpg">
+        <div class="overlay-even">
+          <h5>Tindakan pemulihan</h5>
+          <p>membersihka danmengangkat material limabah atau polutan dari tanah dan air</p>
+          <button class="btn btn-light btn-sm">Read More</button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+</section>
+<div class="wrapper-berita">
+  <div class="subtitle-berita">LATEST NEWS</div>
+  <div class="title-berita">Mari berbagi dan peduli sebelum alam kehilangan kekuatannya.</div>
+
+  <div class="container">
+    <div class="row" id="cards"></div>
+  </div>
+</div>
+
+
+<section class="gallery">
+  <h4>OUR WORK</h4>
+  <h2>We consider environment welfare</h2>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+  <div class="gallery-container">
+    
+    <div class="card-galery">
+      <img src="asset/Beautiful morning view from indonesia of mountains and tropical forest _ Premium Photo.jpg" alt="">
+      <div class="overlay-galery">Sawah dan Gunung</div>
+    </div>
+
+    <div class="card-galery">
+      <img src="asset/A fantastic family activity.jpg" alt="">
+      <div class="overlay-galery">Gunung</div>
+    </div>
+
+    <div class="card-galery">
+      <img src="asset/A Holiday in an Evergreen State of India_ Kerala.jpg" alt="">
+      <div class="overlay-galery">Pohon mangrofe</div>
+    </div>
+
+  </div>
+</section>
+
+<div class="wrapper-volunter">
+  <div class="container-volunter">
+
+    <div class="left">
+      <div class="card-volunter">
+        <img src="https://i.pravatar.cc/150?img=1">
+        <div class="overlay-volunter">Michel Brown<br>Communicator</div>
+      </div>
+
+      <div class="card-volunter">
+        <img src="https://i.pravatar.cc/150?img=2">
+        <div class="overlay-volunter">Michel Brown<br>Communicator</div>
+      </div>
+
+      <div class="card-volunter">
+        <img src="https://i.pravatar.cc/150?img=3">
+        <div class="overlay-volunter">Michel Brown<br>Communicator</div>
+      </div>
+
+      <div class="card-volunter">
+        <img src="https://i.pravatar.cc/150?img=4">
+        <div class="overlay-volunter">Michel Brown<br>Communicator</div>
+      </div>
+    </div>
+
+    <div class="right">
+      <h4>BECOME A VOLUNTEER?</h4>
+      <h2>Join your hand with us for a better life and beautiful future.</h2>
+
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      </p>
+
+      <ul class="list">
+        <li>✔ We are friendly to each other</li>
+        <li>✔ Free training provided</li>
+        <li>✔ Opportunity to help environment</li>
+        <li>✔ No requirements</li>
+        <li>✔ Totally free</li>
+      </ul>
+
+      <button onclick="join()">Join With Us</button>
+    </div>
+
+  </div>
+</div>
+
+
+<section id="contact.html" class="">
+<div class="footer">
+  <div class="footer-container">
+
+    <div class="newsletter">
+      <h3>Newsletter</h3>
+      <p>Dolor amet sit justo amet elit clita ipsum elit est lorem ipsum dolor sit amet.</p>
+      <input type="email" placeholder="Enter your email">
+      <button>SignUp</button>
+    </div>
+
+    <div>
+      <h3>Our Services</h3>
+      <ul>
+        <li>Ocean Turtle</li>
+        <li>White Tiger</li>
+        <li>Social Ecology</li>
+        <li>Loneliness</li>
+        <li>Beauty of Life</li>
+        <li>Present for You</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Volunteer</h3>
+      <ul>
+        <li>Karen Dawson</li>
+        <li>Jack Simmons</li>
+        <li>Michael Linden</li>
+        <li>Simon Green</li>
+        <li>Natalie Channing</li>
+        <li>Caroline Gerwig</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Our Gallery</h3>
+      <div class="gallery-footer">
+        <img src="asset/Beautiful morning view from indonesia of mountains and tropical forest _ Premium Photo.jpg">
+        <img src="asset/A Holiday in an Evergreen State of India_ Kerala.jpg">
+        <img src="asset/Cambodia.jpg">
+        <img src="asset/Indonesia Nature.jpg">
+        <img src="asset/Monsoon Visits.jpg">
+        <img src="asset/download (28).jpg">
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<script>
+  
+
+const counters = document.querySelectorAll('.counter');
+let started = false;
+
+window.addEventListener("scroll", () => {
+  const section = document.querySelector(".achievement");
+
+  const sectionTop = section.offsetTop - window.innerHeight;
+
+  if (!started && window.scrollY > sectionTop) {
+    counters.forEach(counter => {
+      let update = () => {
+        let target = +counter.getAttribute('data-target');
+        let count = +counter.innerText;
+        let speed = target / 100;
+
+        if(count < target){
+          counter.innerText = Math.ceil(count + speed);
+          setTimeout(update, 20);
+        } else {
+          counter.innerText = target;
+        }
+      }
+      update();
+    });
+
+    started = true;
+  }
+});
+
+const data = [
+  {
+    img: "https://i0.wp.com/gapki.id/dir-site/uploads/2016/06/dishut.sultengprov.go_.idviakebakaran-hutan.jpg?fit=800%2C435&ssl=1",
+    title: "paru-paru dunia yang akan terancam punah",
+    desc: "Lorem ipsum dolor sit amet consectetur adip sed eiusmod amet consectetur adip sed eiusmod tempor.",
+    date: "Dec 01, 2024",
+    like: 3,
+    comment: 0
+  },
+  {
+    img: "https://unair.ac.id/wp-content/uploads/2025/12/1000055358-1-1024x683.jpg",
+    title: "Pentingnya menanan kebali/reboisasi ",
+    desc: "Lorem ipsum dolor sit amet consectetur adip sed eiusmod amet consectetur adip sed eiusmod tempor.",
+    date: "Dec 01, 2024",
+    like: 3,
+    comment: 0
+  },
+  {
+    img: "https://picsum.photos/300/200?3",
+    title: "Dampak nyata deforestasi bagi iklim",
+    desc: "Lorem ipsum dolor sit amet consectetur adip sed eiusmod amet consectetur adip sed eiusmod tempor.",
+    date: "Dec 01, 2024",
+    like: 3,
+    comment: 0
+  },
+  {
+    img: "https://picsum.photos/300/200?4",
+    title: "langkah kecil kita untuk bumi yang hijau",
+    desc: "Lorem ipsum dolor sit amet consectetur adip sed eiusmod amet consectetur adip sed eiusmod tempor.",
+    date: "Dec 01, 2024",
+    like: 3,
+    comment: 0
+  }
+];
+
+const container = document.getElementById("cards");
+
+data.forEach(item => {
+  const col = document.createElement("div");
+  col.className = "col-md-3 mb-4";
+
+  col.innerHTML = `
+    <div class="card shadow-sm">
+      <img src="${item.img}" class="card-img-top">
+      <div class="meta">
+        <span><i class="bi bi-calendar"></i> ${item.date}</span>
+        <span><i class="bi bi-heart"></i> ${item.like}</span>
+        <span><i class="bi bi-chat"></i> ${item.comment}</span>
+      </div>
+      <div class="card-body text-start">
+        <h6 class="card-title">${item.title}</h6>
+        <p class="card-text small text-muted">${item.desc}</p>
+        <a href="#" class="btn btn-green btn-sm">Read More</a>
+      </div>
+    </div>
+  `;
+
+  container.appendChild(col);
+});
+
+
+
+</script>
+
+</body>
+</html>
